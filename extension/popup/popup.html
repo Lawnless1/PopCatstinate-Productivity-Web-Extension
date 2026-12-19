@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PopCatstinate</title>
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="loading.css">
+</head>
+<body>
+  <button id="back" class="arrow" type="button" aria-label="Back to the week" hidden>&#9665;</button>
+  <img id="good" src="../assets/good.png" alt="" hidden>
+  <img id="bad" src="../assets/bad.png" alt="" hidden>
+
+  <h1 id="title">PopCatstinate</h1>
+  <p id="summary">Reading your history…</p>
+
+  <section id="chart-wrapper">
+    <button id="previous" class="arrow" type="button" aria-label="Earlier week">&#9664;</button>
+    <div id="chart-container"><canvas id="chart"></canvas></div>
+    <button id="next" class="arrow" type="button" aria-label="Later week">&#9654;</button>
+  </section>
+  <p id="hint"></p>
+
+  <div id="overlay">
+    <section id="loading">
+      <div class="lds-roller"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+      <p>Loading analytics</p>
+    </section>
+  </div>
+
+  <p id="privacy">Worked out on this computer. Your history is never sent anywhere.</p>
+
+  <script src="../lib/chart.umd.js"></script>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,2 +1,4 @@
-__pycache__
-GoogleNews*
+node_modules/
+*.zip
+.DS_Store
+__pycache__/

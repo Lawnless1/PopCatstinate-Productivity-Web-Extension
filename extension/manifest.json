@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "PopCatstinate",
+  "description": "See how productive your browsing is. Everything stays on your computer.",
+  "version": "2.0.0",
+  "minimum_chrome_version": "116",
+  "permissions": ["history"],
+  "icons": { "128": "assets/logo.png" },
+  "action": {
+    "default_title": "My productivity",
+    "default_popup": "popup/popup.html"
+  }
+}

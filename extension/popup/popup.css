@@ -35,14 +35,14 @@ h1 {
     text-align: center;
 }
 
-#goodImage {
+#good {
     position: absolute;
     top: 19px;
     right: 108px;
     width: 82px;
     z-index: -1;
 }
-#badImage {
+#bad {
     position: absolute;
     top: 19px;
     right: 314px;
@@ -83,42 +83,17 @@ h1 {
 
 #chart {
     flex-grow: 1;
-    transform: scale(0);
+    transform: scale(0.8);
     opacity: 0;
     transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
 }
 
-#toast {
-    width: inherit;
-    height: 30px;
-    padding: 10px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-
-    position: fixed;
-    top: -70px;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 1000 !important;
-
-    color: #d0c7c7;
-    background-color: #620000;
-    border-radius: 10px;
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
-
-    transition: top 0.3s ease-in-out;
-}
-
-#backButton {
+#back {
     position: absolute;
     top: 10px;
     left: 10px;
     padding: 10px;
     font-size: 15px;
-    display: none;
 }
 
 #overlay {
@@ -133,7 +108,7 @@ h1 {
     pointer-events: none;
 }
 
-#loading-indicator {
+#loading {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -143,8 +118,16 @@ h1 {
     transition: opacity 0.5s ease-out;
 }
 
-#loading-indicator p {
+#loading p {
     font-size: 20px;
     font-weight: 500;
     color: #383838;
 }
+.arrow { border: 0; font: inherit; }
+.arrow:disabled { opacity: 0.35; cursor: default; box-shadow: none; }
+[hidden] { display: none !important; }
+.ready #chart { transform: scale(1); opacity: 1; }
+#overlay.done { backdrop-filter: blur(0); }
+#overlay.done #loading { opacity: 0; }
+#hint, #privacy { text-align: center; font-size: 12px; color: #5b4a6e; margin: 6px 0 0; }
+#privacy { opacity: 0.7; }
